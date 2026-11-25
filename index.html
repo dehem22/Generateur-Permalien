@@ -159,6 +159,7 @@
         <option value="73">73 - Savoie (AD)</option>
         <option value="75">75 - Paris (AD)</option>
         <option value="77">77 - Seine-et-Marne (AD)</option>
+        <option value="974">974 - La Réunion (AD)</option>
         <option value="am_nantes">44 - Nantes (AM)</option>
         <option value="am_saint_etienne">42 - Saint-Étienne (AM)</option>
     </select>
@@ -264,6 +265,12 @@ const deptsConfig = {
         mode: "fichier",
         placeholderCote: "Ex: 6e91/13",
         placeholderInfo: "Ex: frad077_6e0091_013_075.jpg"
+    },
+    "974": {
+        baseUrl: "https://departement974.fr/mdr/index.php/docnumViewer/afficheUdDocNum/",
+        mode: "fichier",
+        placeholderCote: "Ex: 4E1/310",
+        placeholderInfo: "Ex: FRAD974_4_E_01_310_021.jpg"
     },
     "73": {
         mode: "savoie"
@@ -565,6 +572,7 @@ function reinitialiser() {
 
 // Noms alternatifs acceptés (en plus des valeurs de la liste : 09, 11, 38, am_nantes...)
 const alias = {
+    "reunion": "974", "la_reunion": "974",
     "savoie": "73",
     "nantes": "am_nantes", "44": "am_nantes",
     "saint_etienne": "am_saint_etienne", "st_etienne": "am_saint_etienne",
@@ -615,3 +623,4 @@ window.addEventListener('hashchange', appliquerAdresse);
 
 </body>
 </html>
+
